@@ -1,8 +1,5 @@
 # Documentación de Arquitectura CapstoneHUB - arc42
 
-> **Estado del documento:** actualizado según el estado actual del repositorio.
-> En las tablas donde aplica, la columna **Estado** distingue lo **Implementado** de lo **Planificado** (aún sin código).
-
 # Introducción y Metas {#section-introduction-and-goals}
 
 ## Vista de Requerimientos {#_vista_de_requerimientos}
